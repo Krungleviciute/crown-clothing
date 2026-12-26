@@ -5,7 +5,7 @@
   "proxy": "http://localhost:5000",
   "dependencies": {
     "axios": "^0.19.2",
-    "firebase": "^6.6.0",
+    "firebase": "^13.5.1",
     "node-sass": "^9.0.0",
     "react": "^16.13.1",
     "react-dom": "^16.13.1",
